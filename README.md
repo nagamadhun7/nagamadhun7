@@ -1,4 +1,4 @@
-# Hi there, I'm Naga Madhu Nadakuduru
+# 👋 Hi, I'm Naga Madhu Nadakuduru
 
 ### Backend & Frontend Software Engineer | Passionate about building scalable, real-time, and impactful applications
 
@@ -8,35 +8,43 @@
 
 ---
 
-## 🛠️ Skills
+## 🛠️ Skills & Technologies
 
-**Languages:** JavaScript, TypeScript, Java, Python, SQL  
-**Frontend:** React.js, Next.js, Redux, React Hooks, HTML, CSS, Tailwind CSS, GraphQL, Axios, Socket.io  
-**Backend:** Node.js, Express.js, Spring Boot, REST APIs, Microservices, JWT/OAuth2  
-**Databases:** MySQL, PostgreSQL, MongoDB, Firebase, Redis  
-**Cloud & DevOps:** AWS (EC2, ECS, S3), Docker, GitHub Actions, CI/CD  
-**Testing & Tools:** Jest, Cypress, Postman, Swagger, ESLint  
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> 
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" /> 
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=java&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> 
+  <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white" /> 
+</p>
 
 ---
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
 ### [CuddleUp – AI Mental Wellness App](#)
-**Frontend:** React.js | Node.js | Firebase | Socket.io | OpenAI GPT  
-Built a full-stack app for real-time mood tracking with AI sentiment analysis and interactive dashboards. Empowered users with actionable wellness insights in real-time.  
-
+💻 **Tech Stack:** React.js | Node.js | Firebase | Socket.io | OpenAI GPT  
+✨ Developed **interactive, real-time dashboards** and integrated AI sentiment analysis to provide **actionable mental wellness insights** to users.  
 
 ### [CreatorSights – AI YouTube Analytics SaaS](#)
-**Frontend & Backend:** React.js | Node.js/Express | MongoDB | Redis | AWS Lambda | OpenAI GPT  
-Developed a SaaS platform that ingests YouTube comments in real-time, performs sentiment analysis, and provides AI-driven insights to content creators.  
+💻 **Tech Stack:** React.js | Node.js/Express | MongoDB | Redis | AWS Lambda | OpenAI GPT  
+✨ Built a **real-time SaaS platform** that ingests YouTube comments, performs **sentiment analysis**, and provides **AI-driven insights** to content creators.  
+
+### Other Notable Projects
+- **InfyMe Dashboard:** Enterprise dashboards for 200K+ employees using React & GraphQL.  
+- **Banking APIs:** Spring Boot microservices with Kafka, Redis caching, and AWS deployment.  
 
 
-### [Other Projects](#)
-- **InfyMe Dashboard:** Built internal enterprise dashboards with React and GraphQL for 200K+ employees.  
-- **Banking APIs:** Developed Spring Boot microservices with Kafka integration for asynchronous workflows, optimized Redis caching, and AWS deployments.
 
 ---
 
-## 💬 Get in Touch
+## 💬 Let’s Connect
 
-I’m always excited to connect with fellow developers or collaborate on impactful projects. Feel free to reach out via [LinkedIn](https://linkedin.com/in/nagamadhun) or [email](mailto:nadakudurunagamadhu07@gmail.com).
+I’m always excited to collaborate on **innovative projects and impactful applications**.  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nagamadhun)  
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nadakudurunagamadhu07@gmail.com)
