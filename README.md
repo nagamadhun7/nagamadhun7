@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Naga Madhu Nadakuduru
 
-### Backend & Frontend Software Engineer | Passionate about building scalable, real-time, and impactful applications
+### Full Stack Software Engineer | Passionate about building scalable, real-time, and impactful applications
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/nagamadhun7) 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/nagamadhun7)
