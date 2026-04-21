@@ -31,6 +31,11 @@
 💻 **Tech Stack:** React.js | Node.js | Firebase | Socket.io | OpenAI GPT  
 ✨ Developed **interactive, real-time dashboards** and integrated AI sentiment analysis to provide **actionable mental wellness insights** to users.  
 
+### [JournalAI – AI Story Generation Platform](#)
+💻 **Tech Stack:** React.js | Node.js | Supabase | PostgreSQL | GPT  
+✨ Built a full-stack journaling platform with a **prompt-engineered AI storytelling engine** 
+that transforms multi-day journal entries into **structured narratives** using long-context GPT pipelines.
+
 ### [CreatorSights – AI YouTube Analytics SaaS](#)
 💻 **Tech Stack:** React.js | Node.js/Express | MongoDB | Redis | AWS Lambda | OpenAI GPT  
 ✨ Built a **real-time SaaS platform** that ingests YouTube comments, performs **sentiment analysis**, and provides **AI-driven insights** to content creators.  
